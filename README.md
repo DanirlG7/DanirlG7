@@ -36,11 +36,13 @@
 
 ### 🌐 Idiomas
 <div align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" height="45" alt="css logo" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" height="45" alt="java logo" />
+  <img width="15" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="45" alt="js logo" />
   <img width="15" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" height="45" alt="html5 logo" />
   <img width="15" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" height="45" alt="java logo" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" height="45" alt="css logo" />
 </div>
 
 <br>
@@ -66,19 +68,17 @@
 <br>
 <hr>
 
-<!-- BLOCO INOVADOR E CLEAN -->
+<!-- BLOCO DE ATIVIDADE AZUL (PULSE) -->
 <div align="center">
   <p><b>📊 Frequência de Código</b></p>
-  <!-- GRÁFICO DE ATIVIDADE "PULSE" (Muito Clean) -->
   <img src="https://github-readme-activity-graph.vercel.app/graph?username=DanirlG7&theme=react-dark&hide_border=true&area=true" width="100%" />
 </div>
 
 <br>
 
 <div align="center">
-  <!-- TOP LANGUAGES SLIM -->
-  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=DanirlG7&show_icons=true&locale=en&layout=compact&theme=tokyonight&hide_border=true" height="150" />
-  &nbsp;&nbsp;
-  <!-- STATUS SLIM -->
+  <!-- STATS E LINGUAGENS SLIM -->
   <img src="https://github-readme-stats.vercel.app/api?username=DanirlG7&show_icons=true&theme=tokyonight&hide_border=true" height="150" />
+  &nbsp;&nbsp;
+  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=DanirlG7&show_icons=true&locale=en&layout=compact&theme=tokyonight&hide_border=true" height="150" />
 </div>
